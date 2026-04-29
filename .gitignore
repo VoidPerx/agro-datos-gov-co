@@ -1,0 +1,64 @@
+# ─── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ─── Entornos virtuales ───────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── IDE ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ─── Jupyter ──────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Datos (no subir datos crudos ni procesados al repo) ──────────
+data/raw/**/*.parquet
+data/raw/**/*.csv
+data/raw/**/*.json
+data/staging/**/*.parquet
+data/staging/**/*.csv
+data/curated/**/*.parquet
+data/curated/**/*.csv
+data/marts/**/*.parquet
+data/marts/**/*.csv
+
+# Mantener estructura de carpetas con .gitkeep
+!data/**/.gitkeep
+
+# ─── Variables de entorno ────────────────────────────────────────
+config/.env
+.env
+*.env
+
+# ─── Reportes generados ──────────────────────────────────────────
+reports/figures/*.png
+reports/figures/*.svg
+reports/figures/*.pdf
+reports/outputs/*.html
+reports/outputs/*.xlsx
+
+# ─── Logs ────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Cache ───────────────────────────────────────────────────────
+.cache/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
